@@ -1,68 +1,63 @@
 {
   "runtimeTarget": {
-    "name": ".NETCoreApp,Version=v8.0",
+    "name": ".NETCoreApp,Version=v10.0",
     "signature": ""
   },
   "compilationOptions": {},
   "targets": {
-    ".NETCoreApp,Version=v8.0": {
+    ".NETCoreApp,Version=v10.0": {
       "Luban.MsgPack/1.0.0": {
         "dependencies": {
           "Luban.Core": "1.0.0",
-          "MessagePack": "3.1.7"
+          "MessagePack": "4.1.1"
         },
         "runtime": {
           "Luban.MsgPack.dll": {}
         }
       },
-      "MessagePack/3.1.7": {
+      "MessagePack/4.1.1": {
         "dependencies": {
-          "MessagePack.Annotations": "3.1.7",
-          "Microsoft.NET.StringTools": "17.11.4"
+          "SerializerFoundation": "1.4.2"
         },
         "runtime": {
-          "lib/net8.0/MessagePack.dll": {
-            "assemblyVersion": "3.1.7.0",
-            "fileVersion": "3.1.7.0"
+          "lib/net10.0/MessagePack.dll": {
+            "assemblyVersion": "4.1.1.0",
+            "fileVersion": "4.1.1.0",
+            "localPath": "MessagePack.dll"
           }
         }
       },
-      "MessagePack.Annotations/3.1.7": {
+      "NLog/6.2.2": {
         "runtime": {
-          "lib/netstandard2.0/MessagePack.Annotations.dll": {
-            "assemblyVersion": "3.1.7.0",
-            "fileVersion": "3.1.7.0"
+          "lib/netstandard2.1/NLog.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.2.2.5975",
+            "localPath": "NLog.dll"
           }
         }
       },
-      "Microsoft.NET.StringTools/17.11.4": {
-        "runtime": {
-          "lib/net8.0/Microsoft.NET.StringTools.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "17.11.4.40609"
-          }
-        }
-      },
-      "NLog/5.3.4": {
-        "runtime": {
-          "lib/netstandard2.0/NLog.dll": {
-            "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.3.4.2778"
-          }
-        }
-      },
-      "Scriban/7.2.5": {
+      "Scriban/7.6.1": {
         "runtime": {
           "lib/net8.0/Scriban.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.2.5.0"
+            "fileVersion": "7.6.1.0",
+            "localPath": "Scriban.dll"
+          }
+        }
+      },
+      "SerializerFoundation/1.4.2": {
+        "runtime": {
+          "lib/net9.0/SerializerFoundation.dll": {
+            "assemblyVersion": "1.4.2.0",
+            "fileVersion": "1.4.2.0",
+            "localPath": "SerializerFoundation.dll"
           }
         }
       },
       "Luban.Core/1.0.0": {
         "dependencies": {
-          "NLog": "5.3.4",
-          "Scriban": "7.2.5"
+          "NLog": "6.2.2",
+          "Scriban": "7.6.1"
         },
         "runtime": {
           "Luban.Core.dll": {
@@ -79,40 +74,33 @@
       "serviceable": false,
       "sha512": ""
     },
-    "MessagePack/3.1.7": {
+    "MessagePack/4.1.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-gXpifaxbhfBqh8bVToQn9j+OgCnhXWMbRCV7RQIbCVa9CNJG1fY6oHAYYl+ER3Tb9uUIHiQ5QbGiGwwFhoagbA==",
-      "path": "messagepack/3.1.7",
-      "hashPath": "messagepack.3.1.7.nupkg.sha512"
+      "sha512": "sha512-K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
+      "path": "messagepack/4.1.1",
+      "hashPath": "messagepack.4.1.1.nupkg.sha512"
     },
-    "MessagePack.Annotations/3.1.7": {
+    "NLog/6.2.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-IW1yX9viarFl/Dsio5G+pM90JkOSW4xhAiJcKxPPF5rzyp2/yCpieWju8G99QLEmaQeze2uQMEskUBA59YZmkw==",
-      "path": "messagepack.annotations/3.1.7",
-      "hashPath": "messagepack.annotations.3.1.7.nupkg.sha512"
+      "sha512": "sha512-Hoxigm/d7wY/+y4y2ILF2ERSojhxgLd8ASBZQbrnm52jB5NHkF4AWW5tZzMxJ/HTOp0bLwClGOokrA31iSXuMA==",
+      "path": "nlog/6.2.2",
+      "hashPath": "nlog.6.2.2.nupkg.sha512"
     },
-    "Microsoft.NET.StringTools/17.11.4": {
+    "Scriban/7.6.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-mudqUHhNpeqIdJoUx2YDWZO/I9uEDYVowan89R6wsomfnUJQk6HteoQTlNjZDixhT2B4IXMkMtgZtoceIjLRmA==",
-      "path": "microsoft.net.stringtools/17.11.4",
-      "hashPath": "microsoft.net.stringtools.17.11.4.nupkg.sha512"
+      "sha512": "sha512-EHEiHXenLu4qbPE+pplWzPKX937juMGW5BPVCHF8pyllWvQP0H57BAtWxiyMTk4G+aKH8iHLKgcoYSHemP6DJg==",
+      "path": "scriban/7.6.1",
+      "hashPath": "scriban.7.6.1.nupkg.sha512"
     },
-    "NLog/5.3.4": {
+    "SerializerFoundation/1.4.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-gLy7+O1hEYJXIlcTr1/VWjGXrZTQFZzYNO18IWasD64pNwz0BreV+nHLxWKXWZzERRzoKnsk2XYtwLkTVk7J1A==",
-      "path": "nlog/5.3.4",
-      "hashPath": "nlog.5.3.4.nupkg.sha512"
-    },
-    "Scriban/7.2.5": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-6HDyv0P6PVdx/prWM3Aw0QHAT/DCpkBxOovZ2iPIH4L4ZvJ13JNYJgyUI+xJ5K2agXreYTBe23AL5ZQNTqJQvA==",
-      "path": "scriban/7.2.5",
-      "hashPath": "scriban.7.2.5.nupkg.sha512"
+      "sha512": "sha512-EA0K1OxHMO04Av1UTkuSEOkS2ZEAThACSZKz6HTY5tzCAUOBMAB+mBFLdEhz8VU6FRZ5CSqarsLl04HWBgTmjA==",
+      "path": "serializerfoundation/1.4.2",
+      "hashPath": "serializerfoundation.1.4.2.nupkg.sha512"
     },
     "Luban.Core/1.0.0": {
       "type": "project",

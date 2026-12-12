@@ -9,6 +9,7 @@ dotnet %LUBAN_DLL% ^
     -d bin^
     --conf %CONF_ROOT%\luban.conf ^
     -x outputCodeDir=gen ^
+    -x rust-bin.runtimeCratePath=../../luban_lib ^
     -x outputDataDir=..\GeneratedData\bytes ^
     -x pathValidator.rootDir=%WORKSPACE%\Projects\Csharp_Unity_bin ^
     -x l10n.provider=default ^
